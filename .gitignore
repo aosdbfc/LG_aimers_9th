@@ -1,0 +1,12 @@
+data/*
+!data/README.md
+runs/
+model/
+output/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.py[cod]
+*.zip
+*.pkl
+*.npz
